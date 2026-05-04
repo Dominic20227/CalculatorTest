@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CalculatorTest.API.Tests/CalculatorTest.API.Tests.csproj" />
+  <Project Path="CalculatorTest.API/CalculatorTest.API.csproj" />
+  <Project Path="CalculatorTest.Services.Tests/CalculatorTest.Services.Tests.csproj" Id="fbab9c28-9301-476b-af57-78943bc995aa" />
+  <Project Path="CalculatorTest.Services/CalculatorTest.Services.csproj" />
+</Solution>

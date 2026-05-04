@@ -1,0 +1,13 @@
+<div class="container">
+  <h1 class="mb-4">Calculator</h1>
+  <p class="text-muted">A simple calculator that calls a .NET Web API.</p>
+
+  <button type="button" class="btn btn-primary" (click)="openCalculator()">
+    Open Calculator
+  </button>
+
+  <app-calculator
+    *ngIf="showModal"
+    (close)="closeCalculator()">
+  </app-calculator>
+</div>
